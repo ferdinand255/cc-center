@@ -1,0 +1,28 @@
+{
+  "name": "computer-center",
+  "version": "1.0.0",
+  "description": "Site vitrine officiel de Computer Center - Centre de formation professionnelle en informatique",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 3000",
+    "build": "echo 'Static site - no build needed'",
+    "start": "python -m http.server 8000"
+  },
+  "keywords": [
+    "computer-center",
+    "formation",
+    "informatique",
+    "benin",
+    "cotonou",
+    "programmation",
+    "reseaux",
+    "cybersecurite"
+  ],
+  "author": "Computer Center",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ferdinand255/cc-center.git"
+  },
+  "homepage": "https://computer-center.vercel.app"
+}

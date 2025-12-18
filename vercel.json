@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "name": "computer-center",
+  "builds": [
+    {
+      "src": "**/*.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "**/*.jpg",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "**/*.png",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/",
+      "dest": "/accueil_-_computer_center/code.html"
+    },
+    {
+      "src": "/accueil",
+      "dest": "/accueil_-_computer_center/code.html"
+    },
+    {
+      "src": "/formations",
+      "dest": "/nos_formations_-_computer_center/code.html"
+    },
+    {
+      "src": "/a-propos",
+      "dest": "/à_propos_-_computer_center/code.html"
+    }
+  ],
+  "cleanUrls": true,
+  "trailingSlash": false
+}
